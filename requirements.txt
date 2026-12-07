@@ -1,9 +1,5 @@
-httpx
-google-play-scraper
-pycryptodome
-protobuf-decoder
-protobuf
 requests
-aiohttp
+pycryptodome
 urllib3
+requests
 aiogram >= 3.22
